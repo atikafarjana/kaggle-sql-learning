@@ -84,7 +84,7 @@ Through these exercises, I learned how to retrieve, filter, group, aggregate, an
 ## 🏆 Certificate of Completion
 
 Successfully completed the **Intro to SQL** course on Kaggle.
-
+**Intro to SQL Certificate.png**
 **Platform:** Kaggle  
 **Course:** Intro to SQL  
 **Completion Date:** November 29, 2026
