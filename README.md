@@ -86,6 +86,7 @@ Through these exercises, I learned how to retrieve, filter, group, aggregate, an
 Successfully completed the **Intro to SQL** course on Kaggle.
 
 **https://github.com/atikafarjana/kaggle-sql-learning/blob/main/Intro%20to%20SQL%20Certificate.png**
+
 **Platform:** Kaggle  
 **Course:** Intro to SQL  
 **Completion Date:** November 29, 2026
