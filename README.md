@@ -81,7 +81,13 @@ WHERE q.tags LIKE '%bigquery%';
 Through these exercises, I learned how to retrieve, filter, group, aggregate, and combine data using SQL. I also gained practical experience working with public datasets through Google BigQuery.
 
 ## Certificate
-Successfully completed Kaggle's **Intro to SQL** course.
+## 🏆 Certificate of Completion
+
+Successfully completed the **Intro to SQL** course on Kaggle.
+
+**Platform:** Kaggle  
+**Course:** Intro to SQL  
+**Completion Date:** November 29, 2026
 
 ## Conclusion
 This project represents my first practical step toward developing data analysis skills. I plan to continue practicing SQL and exploring larger datasets.
